@@ -1,0 +1,20 @@
+{
+ "awards_scanned": 2719,
+ "fy_end": "2026-09-30",
+ "fy_final3_net": 104385011.1,
+ "fy_straddle_net": 132447265.35,
+ "fy_straddle_weeks": [
+  "2026-W39",
+  "2026-W40"
+ ],
+ "post_fy_week": {
+  "actions": 7,
+  "deobligation_mods": 3,
+  "largest_new_award": 30775.0,
+  "net_obligations": -12684.19,
+  "new_awards": 1,
+  "week": "2026-W41",
+  "zero_dollar_mods": 2
+ },
+ "transactions_in_window": 243
+}

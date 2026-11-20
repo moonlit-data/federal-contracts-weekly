@@ -1,0 +1,40 @@
+# federal-contracts-weekly configuration.
+# Change these to reuse the tool for a different company or state.
+
+# Market definition: NAICS codes for IT services work performed in Florida.
+naics_codes: ["541511", "541512", "541513", "541519", "518210"]
+states: ["FL"]
+place_of_performance_country: "USA"
+award_type_codes: ["A", "B", "C", "D"]   # definitive contract, purchase order, BPA call, delivery order
+
+# Report windows.
+expire_min_months: 6     # recompete window: period-of-performance ends at least this far out
+expire_max_months: 12    # ... and no later than this
+lookback_months: 24      # how far back to scan award activity when collecting expiring contracts
+trend_weeks: 12          # trailing window for trends and top recipients
+top_n: 10                # rows shown in ranked tables
+incomplete_days: 21      # weeks ending within this many days of the pull date are
+                         # marked "still being reported" (DoD lags up to ~90 days;
+                         # 21 catches the bulk of civilian lag - see docs/data_notes.md)
+
+# Optional: restrict or drop agencies by exact "Awarding Agency" name.
+agencies_include: []     # empty = all agencies
+agencies_exclude: []
+
+# Fetch behaviour (be polite to the public API).
+request_pause_seconds: 0.5
+max_retries: 6
+timeout_seconds: 90
+cache_enabled: true
+
+# Output directories (relative to this file).
+data_dir: data
+reports_dir: reports
+results_dir: results
+logs_dir: logs
+docs_dir: docs
+
+# Optional email delivery. Off by default. Credentials come only from
+# environment variables - see README "Scheduling" for the exact names.
+email:
+  enabled: false

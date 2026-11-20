@@ -1,0 +1,34 @@
+name: Weekly federal contracts report
+
+# Runs every Monday at 12:23 UTC (07:23 EST / 08:23 EDT) - after the previous
+# Sunday closed the week, so the report covers the last complete ISO week.
+on:
+  schedule:
+    - cron: "23 12 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fetch data and build this week's report
+        run: python -m fedreport --config config.yml latest
+      - name: Commit new report
+        run: |
+          git config user.name "moonlit-data"
+          git config user.email "123339729+moonlit-data@users.noreply.github.com"
+          git add reports/ results/ docs/index.html
+          git diff --cached --quiet || git commit -m "Weekly report $(date +%Y-%m-%d)"
+          git push
+
+# Optional email delivery: set email.enabled: true in config.yml and add the
+# FEDREPORT_* secrets (see README > Scheduling) to the repository secrets, then
+# pass --email to the run step above.

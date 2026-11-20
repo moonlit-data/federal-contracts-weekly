@@ -1,0 +1,42 @@
+{
+ "fetched_at": "2026-11-16T12:00:00+00:00",
+ "payload": {
+  "limit": 100,
+  "page_metadata": {"page": 1, "hasNext": true, "next": 2, "previous": null, "hasPrevious": false},
+  "results": [
+   {
+    "Award ID": "TEST001", "Mod": "0", "Recipient Name": "ALPHA SYSTEMS LLC",
+    "Recipient UEI": "AAAA1111", "Action Date": "2026-11-10", "Issued Date": "2026-11-10",
+    "Action Type": "D", "Transaction Amount": 1000000.0, "Award Type": "DELIVERY ORDER",
+    "Awarding Agency": "Department of Defense", "Awarding Sub Agency": "Department of the Army",
+    "Funding Agency": "Department of Defense", "naics_code": "541511",
+    "naics_description": "CUSTOM COMPUTER PROGRAMMING SERVICES", "product_or_service_code": "D310",
+    "Transaction Description": "NEW BASE AWARD", "Last Date to Order": null,
+    "pop_state_code": "FL", "pop_city_name": "TAMPA",
+    "generated_internal_id": "CONT_AWD_TEST001_9700_VEHICLE1_9700", "internal_id": 1001
+   },
+   {
+    "Award ID": "TEST002", "Mod": "P00003", "Recipient Name": "BETA CORP",
+    "Recipient UEI": "BBBB2222", "Action Date": "2026-11-11", "Issued Date": "2024-01-01",
+    "Action Type": "M", "Transaction Amount": -5000.0, "Award Type": "DEFINITIVE CONTRACT",
+    "Awarding Agency": "Department of Veterans Affairs", "Awarding Sub Agency": "VA",
+    "Funding Agency": "Department of Veterans Affairs", "naics_code": "541512",
+    "naics_description": "COMPUTER SYSTEMS DESIGN SERVICES", "product_or_service_code": "D302",
+    "Transaction Description": "DEOBLIGATION MOD", "Last Date to Order": null,
+    "pop_state_code": "FL", "pop_city_name": "ORLANDO",
+    "generated_internal_id": "CONT_AWD_TEST002_3600_-NONE-_-NONE-", "internal_id": 1002
+   },
+   {
+    "Award ID": "TEST003", "Mod": "00", "Recipient Name": null,
+    "Recipient UEI": null, "Action Date": "2026-11-12", "Issued Date": "2026-11-12",
+    "Action Type": "C", "Transaction Amount": 250000.0, "Award Type": "DEFINITIVE CONTRACT",
+    "Awarding Agency": "Department of Energy", "Awarding Sub Agency": "DoE",
+    "Funding Agency": "Department of Energy", "naics_code": null,
+    "naics_description": null, "product_or_service_code": "D301",
+    "Transaction Description": "BASE AWARD MISSING RECIPIENT", "Last Date to Order": null,
+    "pop_state_code": "FL", "pop_city_name": null,
+    "generated_internal_id": "CONT_AWD_TEST003_8900_-NONE-_-NONE-", "internal_id": 1003
+   }
+  ]
+ }
+}

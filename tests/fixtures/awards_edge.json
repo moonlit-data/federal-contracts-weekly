@@ -1,0 +1,45 @@
+{
+ "fetched_at": "2026-11-16T12:00:02+00:00",
+ "payload": {
+  "limit": 100,
+  "page_metadata": {"page": 1, "hasNext": false, "last_record_unique_id": null, "last_record_sort_value": null},
+  "results": [
+   {
+    "internal_id": 2001, "Award ID": "EXPWIN_LO", "Recipient Name": "EDGE SYSTEMS LLC",
+    "Start Date": "2024-05-15", "End Date": "2027-05-15", "Award Amount": 500000.0,
+    "Awarding Agency": "Department of Defense", "Awarding Sub Agency": "Army",
+    "Funding Agency": "Department of Defense", "Contract Award Type": "DELIVERY ORDER",
+    "Description": "ENDS ON LOWER BOUND", "naics_code": "541511",
+    "Last Modified Date": "2026-10-01 00:00:00",
+    "generated_internal_id": "CONT_AWD_EXPWIN_LO_9700_-NONE-_-NONE-"
+   },
+   {
+    "internal_id": 2002, "Award ID": "EXPWIN_HI", "Recipient Name": "BOUNDARY CORP",
+    "Start Date": "2024-11-15", "End Date": "2027-11-15", "Award Amount": 900000.0,
+    "Awarding Agency": "Department of Veterans Affairs", "Awarding Sub Agency": "VA",
+    "Funding Agency": "Department of Veterans Affairs", "Contract Award Type": "DEFINITIVE CONTRACT",
+    "Description": "ENDS ON UPPER BOUND", "naics_code": "541512",
+    "Last Modified Date": "2026-10-01 00:00:00",
+    "generated_internal_id": "CONT_AWD_EXPWIN_HI_3600_-NONE-_-NONE-"
+   },
+   {
+    "internal_id": 2003, "Award ID": "EXPWIN_EARLY", "Recipient Name": "TOO SOON INC",
+    "Start Date": "2024-01-01", "End Date": "2027-05-14", "Award Amount": 700000.0,
+    "Awarding Agency": "Department of Defense", "Awarding Sub Agency": "Navy",
+    "Funding Agency": "Department of Defense", "Contract Award Type": "DEFINITIVE CONTRACT",
+    "Description": "ENDS BEFORE WINDOW", "naics_code": "541511",
+    "Last Modified Date": "2026-10-01 00:00:00",
+    "generated_internal_id": "CONT_AWD_EXPWIN_EARLY_9700_-NONE-_-NONE-"
+   },
+   {
+    "internal_id": 2004, "Award ID": "EXPWIN_LATE", "Recipient Name": "TOO LATE LLC",
+    "Start Date": "2024-01-01", "End Date": "2027-11-16", "Award Amount": 800000.0,
+    "Awarding Agency": "Department of Energy", "Awarding Sub Agency": "DoE",
+    "Funding Agency": "Department of Energy", "Contract Award Type": "DELIVERY ORDER",
+    "Description": "ENDS AFTER WINDOW", "naics_code": "518210",
+    "Last Modified Date": "2026-10-01 00:00:00",
+    "generated_internal_id": "CONT_AWD_EXPWIN_LATE_8900_-NONE-_-NONE-"
+   }
+  ]
+ }
+}

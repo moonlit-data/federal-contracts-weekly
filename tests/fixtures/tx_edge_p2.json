@@ -1,0 +1,20 @@
+{
+ "fetched_at": "2026-11-16T12:00:01+00:00",
+ "payload": {
+  "limit": 100,
+  "page_metadata": {"page": 2, "hasNext": false, "next": null, "previous": 1, "hasPrevious": true},
+  "results": [
+   {
+    "Award ID": "TEST004", "Mod": "0", "Recipient Name": "GAMMA WORKS INC",
+    "Recipient UEI": "GGGG4444", "Action Date": "2026-11-13", "Issued Date": "2026-11-13",
+    "Action Type": "D", "Transaction Amount": 75000.0, "Award Type": "DELIVERY ORDER",
+    "Awarding Agency": "Department of Homeland Security", "Awarding Sub Agency": "FEMA",
+    "Funding Agency": "Department of Homeland Security", "naics_code": "518210",
+    "naics_description": "DATA PROCESSING, HOSTING, AND RELATED SERVICES", "product_or_service_code": "D306",
+    "Transaction Description": "SECOND PAGE BASE AWARD", "Last Date to Order": null,
+    "pop_state_code": "FL", "pop_city_name": "MIAMI",
+    "generated_internal_id": "CONT_AWD_TEST004_7000_VEHICLE2_7000", "internal_id": 1004
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "fetched_at": "2026-11-20T09:58:53+00:00",
+ "payload": {
+  "limit": 100,
+  "page_metadata": {
+   "page": 1,
+   "hasNext": false,
+   "last_record_unique_id": null,
+   "last_record_sort_value": null
+  },
+  "results": [
+   {
+    "Award Amount": 13845.5,
+    "Award ID": "HC101325FE106",
+    "Awarding Agency": "Department of Defense",
+    "Awarding Sub Agency": "Defense Information Systems Agency",
+    "Contract Award Type": "BPA CALL",
+    "Description": "IGVC000361EBM COMMERCIAL SATELLITE SUBSCRIPTION SERVICES.",
+    "End Date": "2029-08-31",
+    "Funding Agency": "Department of Defense",
+    "Last Modified Date": "2025-07-23 14:36:16",
+    "Recipient Name": "INMARSAT GOVERNMENT, INC.",
+    "Start Date": "2025-07-24",
+    "agency_slug": "department-of-defense",
+    "awarding_agency_id": 1173,
+    "generated_internal_id": "CONT_AWD_HC101325FE106_9700_HC101324A0003_9700",
+    "internal_id": 306461942,
+    "naics_code": "541519"
+   },
+   {
+    "Award Amount": 13845.5,
+    "Award ID": "HC101325FE105",
+    "Awarding Agency": "Department of Defense",
+    "Awarding Sub Agency": "Defense Information Systems Agency",
+    "Contract Award Type": "BPA CALL",
+    "Description": "IGVC000360EBM COMMERCIAL SATELLITE SUBSCRIPTION SERVICES.",
+    "End Date": "2029-08-31",
+    "Funding Agency": "Department of Defense",
+    "Last Modified Date": "2025-07-23 14:28:04",
+    "Recipient Name": "INMARSAT GOVERNMENT, INC.",
+    "Start Date": "2025-07-24",
+    "agency_slug": "department-of-defense",
+    "awarding_agency_id": 1173,
+    "generated_internal_id": "CONT_AWD_HC101325FE105_9700_HC101324A0003_9700",
+    "internal_id": 306461941,
+    "naics_code": "541519"
+   },
+   {
+    "Award Amount": 13845.5,
+    "Award ID": "HC101325FE104",
+    "Awarding Agency": "Department of Defense",
+    "Awarding Sub Agency": "Defense Information Systems Agency",
+    "Contract Award Type": "BPA CALL",
+    "Description": "IGVC000359EBM COMMERCIAL SATELLITE SUBSCRIPTION SERVICES.",
+    "End Date": "2029-08-31",
+    "Funding Agency": "Department of Defense",
+    "Last Modified Date": "2025-07-23 13:04:46",
+    "Recipient Name": "INMARSAT GOVERNMENT, INC.",
+    "Start Date": "2025-07-24",
+    "agency_slug": "department-of-defense",
+    "awarding_agency_id": 1173,
+    "generated_internal_id": "CONT_AWD_HC101325FE104_9700_HC101324A0003_9700",
+    "internal_id": 306461940,
+    "naics_code": "541519"
+   },
+   {
+    "Award Amount": 13845.5,
+    "Award ID": "HC101325FE103",
+    "Awarding Agency": "Department of Defense",
+    "Awarding Sub Agency": "Defense Information Systems Agency",
+    "Contract Award Type": "BPA CALL",
+    "Description": "IGVC000358EBM COMMERCIAL SATELLITE SUBSCRIPTION SERVICES.",
+    "End Date": "2029-08-31",
+    "Funding Agency": "Department of Defense",
+    "Last Modified Date": "2025-07-23 12:54:03",
+    "Recipient Name": "INMARSAT GOVERNMENT, INC.",
+    "Start Date": "2025-07-24",
+    "agency_slug": "department-of-defense",
+    "awarding_agency_id": 1173,
+    "generated_internal_id": "CONT_AWD_HC101325FE103_9700_HC101324A0003_9700",
+    "internal_id": 306461939,
+    "naics_code": "541519"
+   }
+  ]
+ }
+}
