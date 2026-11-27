@@ -1,13 +1,13 @@
 week,status,actions,new_awards,net_obligations
-2026-W35,past reporting threshold,28,7,11169378.30
-2026-W36,past reporting threshold,31,9,9434722.00
-2026-W37,past reporting threshold,16,6,41545303.49
-2026-W38,past reporting threshold,29,14,7850641.65
-2026-W39,past reporting threshold,34,20,23819358.03
-2026-W40,past reporting threshold,42,18,108627907.32
-2026-W41,past reporting threshold,7,1,-12684.19
-2026-W42,past reporting threshold,8,0,22643221.11
-2026-W43,past reporting threshold,8,2,10438325.18
-2026-W44,still being reported,16,3,4333205.22
-2026-W45,still being reported,20,1,2108642.76
-2026-W46,still being reported,4,3,898123.09
+2026-W36,not fetched,0,0,0.00
+2026-W37,not fetched,0,0,0.00
+2026-W38,not fetched,0,0,0.00
+2026-W39,not fetched,0,0,0.00
+2026-W40,not fetched,0,0,0.00
+2026-W41,not fetched,0,0,0.00
+2026-W42,not fetched,0,0,0.00
+2026-W43,not fetched,0,0,0.00
+2026-W44,not fetched,0,0,0.00
+2026-W45,not fetched,0,0,0.00
+2026-W46,not fetched,0,0,0.00
+2026-W47,still being reported,7,0,44815736.71

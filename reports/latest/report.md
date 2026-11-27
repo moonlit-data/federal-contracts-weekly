@@ -1,22 +1,19 @@
-# Federal contracts weekly — 2026-W46
-Week ending 2026-11-15 · NAICS 541511, 541512, 541513, 541519, 518210 · FL · data pulled 2026-11-20
+# Federal contracts weekly — 2026-W47
+Week ending 2026-11-22 · NAICS 541511, 541512, 541513, 541519, 518210 · FL · data pulled 2026-11-27
 
-* **4 new actions** (3 new awards, 1 modifications), $898,123 net obligated
-* **285 contracts worth $1,699,141,414** expire 2027-05-15–2027-11-15 (recompete leads)
+* **7 new actions** (0 new awards, 7 modifications), $44,815,737 net obligated
+* **278 contracts worth $874,018,578** expire 2027-05-22–2027-11-22 (recompete leads)
 
 ## New awards
-* 89303027FIM000234 — Optivor Technologies, LLC — Department of Energy — $852,000
-* 36C77627N0053 — Emerging Tech, LLC — Department of Veterans Affairs — $35,992
-* 15JCRT27F00000003 — Lrp Publications, Inc. — Offices, Boards and Divisions — $10,604
 
 ## Top recipients (trailing window)
-* Par Excellence Systems, Inc — $48,923,882 (1 actions)
-* Skylight Inc. — $27,946,876 (5 actions)
-* Vastec Inc — $27,110,829 (1 actions)
-* Metroibr JV LLC — $22,723,637 (2 actions)
-* Logistics Systems Incorporated — $18,633,816 (2 actions)
+* Peraton Inc. — $43,195,066 (1 actions)
+* L3Harris Technologies, Inc. — $1,509,710 (1 actions)
+* Document Storage Systems, Inc. — $96,791 (1 actions)
+* Lrp Publications, Inc. — $14,170 (1 actions)
+* Sangoma US Inc — $0 (1 actions)
 
 ## Data quality
-* Fetched 4 rows vs API count 4 (pulled 2026-11-20); award snapshot pulled 2026-11-20; 0 duplicate rows in the response; 1 negative rows ($−472); this week is within the 21-day reporting threshold — totals may still change. Reporting lag is not measurable from a single pull (the API has no per-transaction reported timestamp); re-running weekly builds the evidence.
+* Fetched 7 rows vs API count 7 (pulled 2026-11-27); award snapshot pulled 2026-11-27; 0 duplicate rows in the response; 1 negative rows ($−0); this week is within the 21-day reporting threshold — totals may still change. Reporting lag is not measurable from a single pull (the API has no per-transaction reported timestamp); re-running weekly builds the evidence.
 
 Source: USAspending.gov API v2.

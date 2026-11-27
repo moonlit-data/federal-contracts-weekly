@@ -1,39 +1,37 @@
 {
- "data_pulled": "2026-11-20",
+ "data_pulled": "2026-11-27",
  "data_quality": {
-  "api_total": 4,
-  "award_api_total": 2719,
-  "award_rows_fetched": 2719,
-  "awards_pulled": "2026-11-20",
+  "api_total": 7,
+  "award_api_total": 2718,
+  "award_rows_fetched": 2718,
+  "awards_pulled": "2026-11-27",
   "duplicates_in_response": 0,
   "extra_rows_stored": 0,
   "missing_naics": 0,
   "missing_recipient": 0,
   "negative_rows": 1,
-  "rows_fetched": 4,
-  "tx_pulled": "2026-11-20",
+  "rows_fetched": 7,
+  "tx_pulled": "2026-11-27",
   "week_incomplete": true
  },
  "expire_window_months": [
   6,
   12
  ],
- "expiring_contracts": 285,
- "expiring_value": 1699141414.48,
- "expiring_value_excluding_largest": 871543985.48,
+ "expiring_contracts": 278,
+ "expiring_value": 874018578.28,
+ "expiring_value_excluding_largest": 775138324.64,
  "incomplete_days": 21,
  "incomplete_weeks": [
-  "2026-W44",
-  "2026-W45",
-  "2026-W46"
+  "2026-W47"
  ],
  "largest_expiring": {
-  "agency": "General Services Administration",
-  "award_id": "47QFCA24F0002",
-  "end_date": "2027-05-16",
-  "recipient": "PERATON INC.",
+  "agency": "Department of Homeland Security",
+  "award_id": "70SBUR23F00000008",
+  "end_date": "2027-10-31",
+  "recipient": "METROIBR JV LLC",
   "type": "DELIVERY ORDER",
-  "value": 827597429.0
+  "value": 98880253.64
  },
  "market": {
   "agencies_exclude": [],
@@ -49,70 +47,82 @@
    "FL"
   ]
  },
- "modifications": 1,
- "net_obligations": 898123.09,
- "new_actions": 4,
- "new_awards": 3,
- "peak_week": "2026-W40",
- "peak_week_net_obligations": 108627907.32,
+ "modifications": 7,
+ "net_obligations": 44815736.71,
+ "new_actions": 7,
+ "new_awards": 0,
+ "peak_week": null,
+ "peak_week_net_obligations": null,
  "top_agencies": [
   {
-   "agency": "Department of Veterans Affairs",
-   "net_obligations": 66610331.19
-  },
-  {
    "agency": "General Services Administration",
-   "net_obligations": 57617423.08
+   "net_obligations": 43195066.0
   },
   {
-   "agency": "Department of Homeland Security",
-   "net_obligations": 35193009.56
+   "agency": "Department of Transportation",
+   "net_obligations": 1509709.8
   },
   {
-   "agency": "Department of Health and Human Services",
-   "net_obligations": 28228845.12
+   "agency": "Department of Veterans Affairs",
+   "net_obligations": 96790.91
   },
   {
-   "agency": "Department of the Treasury",
-   "net_obligations": 27187298.55
+   "agency": "Department of the Interior",
+   "net_obligations": 14170.0
+  },
+  {
+   "agency": "Department of Education",
+   "net_obligations": 0.0
   }
  ],
  "top_recipients": [
   {
    "actions": 1,
-   "net_obligations": 48923882.3,
-   "recipient": "Par Excellence Systems, Inc",
-   "recipient_uei": "N9LFJALEM6K7"
-  },
-  {
-   "actions": 5,
-   "net_obligations": 27946876.38,
-   "recipient": "Skylight Inc.",
-   "recipient_uei": "F1QZXZNLZJF2"
+   "net_obligations": 43195066.0,
+   "recipient": "Peraton Inc.",
+   "recipient_uei": "ZBPQEJVECCT4"
   },
   {
    "actions": 1,
-   "net_obligations": 27110828.55,
-   "recipient": "Vastec Inc",
-   "recipient_uei": "WK93YKKJ94L9"
+   "net_obligations": 1509709.8,
+   "recipient": "L3Harris Technologies, Inc.",
+   "recipient_uei": "H6KFJFUTQ353"
   },
   {
-   "actions": 2,
-   "net_obligations": 22723637.04,
-   "recipient": "Metroibr JV LLC",
-   "recipient_uei": "LB5CWDKJLGC7"
+   "actions": 1,
+   "net_obligations": 96791.31,
+   "recipient": "Document Storage Systems, Inc.",
+   "recipient_uei": "EJL2XFJ1BZJ1"
   },
   {
-   "actions": 2,
-   "net_obligations": 18633815.63,
-   "recipient": "Logistics Systems Incorporated",
-   "recipient_uei": "MMJUKEH7ENA7"
+   "actions": 1,
+   "net_obligations": 14170.0,
+   "recipient": "Lrp Publications, Inc.",
+   "recipient_uei": "UCMPFP9EH2R5"
+  },
+  {
+   "actions": 1,
+   "net_obligations": 0.0,
+   "recipient": "Sangoma US Inc",
+   "recipient_uei": "CR2WVR38Q865"
   }
  ],
- "trend_obligations": 242856143.96,
+ "trend_obligations": 44815736.71,
  "trend_weeks": 12,
- "unfetched_weeks": [],
- "week": "2026-W46",
- "week_ending": "2026-11-15",
- "weeks_past_threshold": 9
+ "unfetched_weeks": [
+  "2026-W36",
+  "2026-W37",
+  "2026-W38",
+  "2026-W39",
+  "2026-W40",
+  "2026-W41",
+  "2026-W42",
+  "2026-W43",
+  "2026-W44",
+  "2026-W45",
+  "2026-W46"
+ ],
+ "week": "2026-W47",
+ "week_ending": "2026-11-22",
+ "weeks_past_threshold": 0
 }
