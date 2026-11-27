@@ -84,9 +84,9 @@ time; rationale in one line.
 
 ## Scheduling
 
-- The GitHub Actions workflow ships at `deploy/github-actions-weekly.yml`
-  rather than `.github/workflows/` — a fresh account cannot push workflow files
-  without extra permissions, so the README tells the user to copy it into place.
+- The GitHub Actions workflow lives at `.github/workflows/weekly-report.yml`
+  and runs every Monday; it first shipped under `deploy/` until the account had
+  the `workflow` permission needed to push workflow files.
 
 ## Testing
 

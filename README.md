@@ -116,10 +116,10 @@ Outputs land in `reports/<ISO week>/`, `reports/latest/`, `results/` and
 
 Three documented options; all run `python -m fedreport latest` from the repo root.
 
-1. **GitHub Actions** — `deploy/github-actions-weekly.yml` contains a Monday cron
+1. **GitHub Actions** — `.github/workflows/weekly-report.yml` runs a Monday cron
    (`23 12 * * 1`, 07:23 EST) that installs deps, runs `latest`, and commits
-   `reports/`, `results/` and `docs/index.html`. Copy it to `.github/workflows/`
-   to enable the run.
+   `reports/`, `results/` and `docs/index.html`. It can also be started by hand
+   from the Actions tab (`workflow_dispatch`).
 2. **Linux cron:**
    ```
    23 7 * * 1 cd /path/to/federal-contracts-weekly && .venv/bin/python -m fedreport latest --config config.yml >> logs/scheduler.log 2>&1
@@ -158,7 +158,7 @@ results/          headline numbers the README quotes (summary.json + CSVs)
 tests/            pytest suite + recorded API fixtures
 docs/             decisions.md, data_notes.md, walkthrough.md, index.html, img/
 scripts/          render_report_png.py, verify_raw.py
-deploy/           github-actions-weekly.yml — copy to .github/workflows/ to enable
+.github/workflows/ weekly-report.yml — the Monday report run
 data/             gitignored: history.duckdb + raw API cache + manifest
 ```
 
