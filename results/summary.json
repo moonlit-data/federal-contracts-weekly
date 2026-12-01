@@ -1,29 +1,29 @@
 {
- "data_pulled": "2026-11-27",
+ "data_pulled": "2026-12-01",
  "data_quality": {
-  "api_total": 7,
-  "award_api_total": 2718,
-  "award_rows_fetched": 2718,
-  "awards_pulled": "2026-11-27",
+  "api_total": 6,
+  "award_api_total": 2710,
+  "award_rows_fetched": 2710,
+  "awards_pulled": "2026-12-01",
   "duplicates_in_response": 0,
   "extra_rows_stored": 0,
   "missing_naics": 0,
   "missing_recipient": 0,
-  "negative_rows": 1,
-  "rows_fetched": 7,
-  "tx_pulled": "2026-11-27",
+  "negative_rows": 2,
+  "rows_fetched": 6,
+  "tx_pulled": "2026-12-01",
   "week_incomplete": true
  },
  "expire_window_months": [
   6,
   12
  ],
- "expiring_contracts": 278,
- "expiring_value": 874018578.28,
- "expiring_value_excluding_largest": 775138324.64,
+ "expiring_contracts": 271,
+ "expiring_value": 866409948.75,
+ "expiring_value_excluding_largest": 767529695.11,
  "incomplete_days": 21,
  "incomplete_weeks": [
-  "2026-W47"
+  "2026-W48"
  ],
  "largest_expiring": {
   "agency": "Department of Homeland Security",
@@ -47,70 +47,63 @@
    "FL"
   ]
  },
- "modifications": 7,
- "net_obligations": 44815736.71,
- "new_actions": 7,
- "new_awards": 0,
+ "modifications": 5,
+ "net_obligations": 54903699.23,
+ "new_actions": 6,
+ "new_awards": 1,
  "peak_week": null,
  "peak_week_net_obligations": null,
  "top_agencies": [
   {
-   "agency": "General Services Administration",
-   "net_obligations": 43195066.0
-  },
-  {
-   "agency": "Department of Transportation",
-   "net_obligations": 1509709.8
-  },
-  {
    "agency": "Department of Veterans Affairs",
-   "net_obligations": 96790.91
+   "net_obligations": 41805537.03
   },
   {
-   "agency": "Department of the Interior",
-   "net_obligations": 14170.0
+   "agency": "Department of Commerce",
+   "net_obligations": 14845000.0
   },
   {
-   "agency": "Department of Education",
+   "agency": "Department of Homeland Security",
    "net_obligations": 0.0
+  },
+  {
+   "agency": "Department of Justice",
+   "net_obligations": -1272.0
+  },
+  {
+   "agency": "General Services Administration",
+   "net_obligations": -1745565.8
   }
  ],
  "top_recipients": [
   {
    "actions": 1,
-   "net_obligations": 43195066.0,
-   "recipient": "Peraton Inc.",
-   "recipient_uei": "ZBPQEJVECCT4"
-  },
-  {
-   "actions": 1,
-   "net_obligations": 1509709.8,
-   "recipient": "L3Harris Technologies, Inc.",
-   "recipient_uei": "H6KFJFUTQ353"
-  },
-  {
-   "actions": 1,
-   "net_obligations": 96791.31,
+   "net_obligations": 41805537.03,
    "recipient": "Document Storage Systems, Inc.",
    "recipient_uei": "EJL2XFJ1BZJ1"
   },
   {
    "actions": 1,
-   "net_obligations": 14170.0,
+   "net_obligations": 14845000.0,
+   "recipient": "L3Harris Technologies, Inc.",
+   "recipient_uei": "QM4EZDV15JL8"
+  },
+  {
+   "actions": 3,
+   "net_obligations": -1272.0,
    "recipient": "Lrp Publications, Inc.",
    "recipient_uei": "UCMPFP9EH2R5"
   },
   {
    "actions": 1,
-   "net_obligations": 0.0,
-   "recipient": "Sangoma US Inc",
-   "recipient_uei": "CR2WVR38Q865"
+   "net_obligations": -1745565.8,
+   "recipient": "Vivsoft Technologies LLC",
+   "recipient_uei": "NP1SRN3N8F48"
   }
  ],
- "trend_obligations": 44815736.71,
+ "trend_obligations": 54903699.23,
  "trend_weeks": 12,
  "unfetched_weeks": [
-  "2026-W36",
   "2026-W37",
   "2026-W38",
   "2026-W39",
@@ -120,9 +113,10 @@
   "2026-W43",
   "2026-W44",
   "2026-W45",
-  "2026-W46"
+  "2026-W46",
+  "2026-W47"
  ],
- "week": "2026-W47",
- "week_ending": "2026-11-22",
+ "week": "2026-W48",
+ "week_ending": "2026-11-29",
  "weeks_past_threshold": 0
 }
