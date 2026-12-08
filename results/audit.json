@@ -1,5 +1,5 @@
 {
- "awards_scanned": 2710,
+ "awards_scanned": 2776,
  "fy_end": "2026-09-30",
  "fy_final3_net": 0,
  "fy_straddle_net": 0,
@@ -16,5 +16,5 @@
   "week": "2026-W41",
   "zero_dollar_mods": 0
  },
- "transactions_in_window": 6
+ "transactions_in_window": 7
 }

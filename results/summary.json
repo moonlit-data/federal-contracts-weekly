@@ -1,37 +1,37 @@
 {
- "data_pulled": "2026-12-01",
+ "data_pulled": "2026-12-08",
  "data_quality": {
-  "api_total": 6,
-  "award_api_total": 2710,
-  "award_rows_fetched": 2710,
-  "awards_pulled": "2026-12-01",
+  "api_total": 7,
+  "award_api_total": 2776,
+  "award_rows_fetched": 2776,
+  "awards_pulled": "2026-12-08",
   "duplicates_in_response": 0,
   "extra_rows_stored": 0,
   "missing_naics": 0,
   "missing_recipient": 0,
-  "negative_rows": 2,
-  "rows_fetched": 6,
-  "tx_pulled": "2026-12-01",
+  "negative_rows": 3,
+  "rows_fetched": 7,
+  "tx_pulled": "2026-12-08",
   "week_incomplete": true
  },
  "expire_window_months": [
   6,
   12
  ],
- "expiring_contracts": 271,
- "expiring_value": 866409948.75,
- "expiring_value_excluding_largest": 767529695.11,
+ "expiring_contracts": 304,
+ "expiring_value": 1188094011.55,
+ "expiring_value_excluding_largest": 1082588185.29,
  "incomplete_days": 21,
  "incomplete_weeks": [
-  "2026-W48"
+  "2026-W49"
  ],
  "largest_expiring": {
-  "agency": "Department of Homeland Security",
-  "award_id": "70SBUR23F00000008",
-  "end_date": "2027-10-31",
-  "recipient": "METROIBR JV LLC",
+  "agency": "Department of Defense",
+  "award_id": "W900KK22F0020",
+  "end_date": "2027-11-30",
+  "recipient": "COLE ENGINEERING SERVICES, INC.",
   "type": "DELIVERY ORDER",
-  "value": 98880253.64
+  "value": 105505826.26
  },
  "market": {
   "agencies_exclude": [],
@@ -48,63 +48,64 @@
   ]
  },
  "modifications": 5,
- "net_obligations": 54903699.23,
- "new_actions": 6,
- "new_awards": 1,
+ "net_obligations": -278987.38,
+ "new_actions": 7,
+ "new_awards": 2,
  "peak_week": null,
  "peak_week_net_obligations": null,
  "top_agencies": [
   {
-   "agency": "Department of Veterans Affairs",
-   "net_obligations": 41805537.03
-  },
-  {
-   "agency": "Department of Commerce",
-   "net_obligations": 14845000.0
-  },
-  {
-   "agency": "Department of Homeland Security",
-   "net_obligations": 0.0
+   "agency": "Department of the Treasury",
+   "net_obligations": 17587.07
   },
   {
    "agency": "Department of Justice",
-   "net_obligations": -1272.0
+   "net_obligations": 2922.0
   },
   {
    "agency": "General Services Administration",
-   "net_obligations": -1745565.8
+   "net_obligations": -98547.86
+  },
+  {
+   "agency": "Department of Veterans Affairs",
+   "net_obligations": -200948.59
   }
  ],
  "top_recipients": [
   {
-   "actions": 1,
-   "net_obligations": 41805537.03,
-   "recipient": "Document Storage Systems, Inc.",
-   "recipient_uei": "EJL2XFJ1BZJ1"
-  },
-  {
-   "actions": 1,
-   "net_obligations": 14845000.0,
-   "recipient": "L3Harris Technologies, Inc.",
-   "recipient_uei": "QM4EZDV15JL8"
-  },
-  {
    "actions": 3,
-   "net_obligations": -1272.0,
+   "net_obligations": 21378.0,
    "recipient": "Lrp Publications, Inc.",
    "recipient_uei": "UCMPFP9EH2R5"
   },
   {
    "actions": 1,
-   "net_obligations": -1745565.8,
-   "recipient": "Vivsoft Technologies LLC",
-   "recipient_uei": "NP1SRN3N8F48"
+   "net_obligations": 17587.07,
+   "recipient": "Information First, Inc.",
+   "recipient_uei": "L4YRB111WR81"
+  },
+  {
+   "actions": 1,
+   "net_obligations": -9823.79,
+   "recipient": "Document Storage Systems, Inc.",
+   "recipient_uei": "EJL2XFJ1BZJ1"
+  },
+  {
+   "actions": 1,
+   "net_obligations": -98547.86,
+   "recipient": "Mantech Advanced Systems International, Inc.",
+   "recipient_uei": "JY2BDT2K58Z6"
+  },
+  {
+   "actions": 1,
+   "net_obligations": -209580.8,
+   "recipient": "Optical Systems Group, Inc.",
+   "recipient_uei": "UMYNMMRJJRD4"
   }
  ],
- "trend_obligations": 54903699.23,
+ "trend_obligations": -278987.38,
  "trend_weeks": 12,
  "unfetched_weeks": [
-  "2026-W37",
   "2026-W38",
   "2026-W39",
   "2026-W40",
@@ -114,9 +115,10 @@
   "2026-W44",
   "2026-W45",
   "2026-W46",
-  "2026-W47"
+  "2026-W47",
+  "2026-W48"
  ],
- "week": "2026-W48",
- "week_ending": "2026-11-29",
+ "week": "2026-W49",
+ "week_ending": "2026-12-06",
  "weeks_past_threshold": 0
 }
