@@ -1,29 +1,29 @@
 {
- "data_pulled": "2026-12-08",
+ "data_pulled": "2026-12-15",
  "data_quality": {
-  "api_total": 7,
-  "award_api_total": 2776,
-  "award_rows_fetched": 2776,
-  "awards_pulled": "2026-12-08",
+  "api_total": 18,
+  "award_api_total": 2778,
+  "award_rows_fetched": 2778,
+  "awards_pulled": "2026-12-15",
   "duplicates_in_response": 0,
   "extra_rows_stored": 0,
   "missing_naics": 0,
   "missing_recipient": 0,
-  "negative_rows": 3,
-  "rows_fetched": 7,
-  "tx_pulled": "2026-12-08",
+  "negative_rows": 4,
+  "rows_fetched": 18,
+  "tx_pulled": "2026-12-15",
   "week_incomplete": true
  },
  "expire_window_months": [
   6,
   12
  ],
- "expiring_contracts": 304,
- "expiring_value": 1188094011.55,
- "expiring_value_excluding_largest": 1082588185.29,
+ "expiring_contracts": 297,
+ "expiring_value": 1190087215.82,
+ "expiring_value_excluding_largest": 1084581389.56,
  "incomplete_days": 21,
  "incomplete_weeks": [
-  "2026-W49"
+  "2026-W50"
  ],
  "largest_expiring": {
   "agency": "Department of Defense",
@@ -47,66 +47,69 @@
    "FL"
   ]
  },
- "modifications": 5,
- "net_obligations": -278987.38,
- "new_actions": 7,
- "new_awards": 2,
+ "modifications": 18,
+ "net_obligations": 7696991.57,
+ "new_actions": 18,
+ "new_awards": 0,
  "peak_week": null,
  "peak_week_net_obligations": null,
  "top_agencies": [
   {
-   "agency": "Department of the Treasury",
-   "net_obligations": 17587.07
-  },
-  {
-   "agency": "Department of Justice",
-   "net_obligations": 2922.0
-  },
-  {
    "agency": "General Services Administration",
-   "net_obligations": -98547.86
+   "net_obligations": 6845679.04
   },
   {
-   "agency": "Department of Veterans Affairs",
-   "net_obligations": -200948.59
+   "agency": "Department of Homeland Security",
+   "net_obligations": 953918.11
+  },
+  {
+   "agency": "Department of Commerce",
+   "net_obligations": 6839.88
+  },
+  {
+   "agency": "Department of Energy",
+   "net_obligations": 0.0
+  },
+  {
+   "agency": "Department of the Treasury",
+   "net_obligations": 0.0
   }
  ],
  "top_recipients": [
   {
-   "actions": 3,
-   "net_obligations": 21378.0,
-   "recipient": "Lrp Publications, Inc.",
-   "recipient_uei": "UCMPFP9EH2R5"
-  },
-  {
    "actions": 1,
-   "net_obligations": 17587.07,
-   "recipient": "Information First, Inc.",
-   "recipient_uei": "L4YRB111WR81"
-  },
-  {
-   "actions": 1,
-   "net_obligations": -9823.79,
-   "recipient": "Document Storage Systems, Inc.",
-   "recipient_uei": "EJL2XFJ1BZJ1"
-  },
-  {
-   "actions": 1,
-   "net_obligations": -98547.86,
+   "net_obligations": 5019015.28,
    "recipient": "Mantech Advanced Systems International, Inc.",
    "recipient_uei": "JY2BDT2K58Z6"
   },
   {
+   "actions": 2,
+   "net_obligations": 1824271.8,
+   "recipient": "Booz Allen Hamilton Inc",
+   "recipient_uei": "JCBMLGPE6Z71"
+  },
+  {
+   "actions": 2,
+   "net_obligations": 752586.67,
+   "recipient": "Four Points Technology, L.l.c.",
+   "recipient_uei": "H1KHJPJH9R51"
+  },
+  {
    "actions": 1,
-   "net_obligations": -209580.8,
-   "recipient": "Optical Systems Group, Inc.",
-   "recipient_uei": "UMYNMMRJJRD4"
+   "net_obligations": 216364.82,
+   "recipient": "Professional Systems Associates, Inc.",
+   "recipient_uei": "CPXAXLLYQYT3"
+  },
+  {
+   "actions": 2,
+   "net_obligations": 41391.51,
+   "recipient": "Document Storage Systems, Inc.",
+   "recipient_uei": "EJL2XFJ1BZJ1"
   }
  ],
- "trend_obligations": -278987.38,
+ "trend_obligations": 7696991.57,
  "trend_weeks": 12,
  "unfetched_weeks": [
-  "2026-W38",
   "2026-W39",
   "2026-W40",
   "2026-W41",
@@ -116,9 +119,10 @@
   "2026-W45",
   "2026-W46",
   "2026-W47",
-  "2026-W48"
+  "2026-W48",
+  "2026-W49"
  ],
- "week": "2026-W49",
- "week_ending": "2026-12-06",
+ "week": "2026-W50",
+ "week_ending": "2026-12-13",
  "weeks_past_threshold": 0
 }
