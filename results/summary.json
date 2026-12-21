@@ -1,29 +1,29 @@
 {
- "data_pulled": "2026-12-15",
+ "data_pulled": "2026-12-21",
  "data_quality": {
-  "api_total": 18,
-  "award_api_total": 2778,
-  "award_rows_fetched": 2778,
-  "awards_pulled": "2026-12-15",
+  "api_total": 11,
+  "award_api_total": 2826,
+  "award_rows_fetched": 2826,
+  "awards_pulled": "2026-12-21",
   "duplicates_in_response": 0,
   "extra_rows_stored": 0,
   "missing_naics": 0,
   "missing_recipient": 0,
-  "negative_rows": 4,
-  "rows_fetched": 18,
-  "tx_pulled": "2026-12-15",
+  "negative_rows": 2,
+  "rows_fetched": 11,
+  "tx_pulled": "2026-12-21",
   "week_incomplete": true
  },
  "expire_window_months": [
   6,
   12
  ],
- "expiring_contracts": 297,
- "expiring_value": 1190087215.82,
- "expiring_value_excluding_largest": 1084581389.56,
+ "expiring_contracts": 314,
+ "expiring_value": 1106304036.28,
+ "expiring_value_excluding_largest": 1002215813.77,
  "incomplete_days": 21,
  "incomplete_weeks": [
-  "2026-W50"
+  "2026-W51"
  ],
  "largest_expiring": {
   "agency": "Department of Defense",
@@ -31,7 +31,7 @@
   "end_date": "2027-11-30",
   "recipient": "COLE ENGINEERING SERVICES, INC.",
   "type": "DELIVERY ORDER",
-  "value": 105505826.26
+  "value": 104088222.51
  },
  "market": {
   "agencies_exclude": [],
@@ -47,70 +47,69 @@
    "FL"
   ]
  },
- "modifications": 18,
- "net_obligations": 7696991.57,
- "new_actions": 18,
- "new_awards": 0,
+ "modifications": 7,
+ "net_obligations": 21883.56,
+ "new_actions": 11,
+ "new_awards": 4,
  "peak_week": null,
  "peak_week_net_obligations": null,
  "top_agencies": [
   {
-   "agency": "General Services Administration",
-   "net_obligations": 6845679.04
+   "agency": "Department of Transportation",
+   "net_obligations": 188624.11
   },
   {
-   "agency": "Department of Homeland Security",
-   "net_obligations": 953918.11
+   "agency": "National Aeronautics and Space Administration",
+   "net_obligations": 23229.48
   },
   {
-   "agency": "Department of Commerce",
-   "net_obligations": 6839.88
+   "agency": "Nuclear Regulatory Commission",
+   "net_obligations": 17008.0
   },
   {
-   "agency": "Department of Energy",
-   "net_obligations": 0.0
+   "agency": "Department of State",
+   "net_obligations": 15304.0
   },
   {
-   "agency": "Department of the Treasury",
-   "net_obligations": 0.0
+   "agency": "Department of Justice",
+   "net_obligations": 65.0
   }
  ],
  "top_recipients": [
   {
    "actions": 1,
-   "net_obligations": 5019015.28,
-   "recipient": "Mantech Advanced Systems International, Inc.",
-   "recipient_uei": "JY2BDT2K58Z6"
-  },
-  {
-   "actions": 2,
-   "net_obligations": 1824271.8,
-   "recipient": "Booz Allen Hamilton Inc",
-   "recipient_uei": "JCBMLGPE6Z71"
-  },
-  {
-   "actions": 2,
-   "net_obligations": 752586.67,
-   "recipient": "Four Points Technology, L.l.c.",
-   "recipient_uei": "H1KHJPJH9R51"
+   "net_obligations": 188624.11,
+   "recipient": "Microtechnologies LLC",
+   "recipient_uei": "CL69E7KATK59"
   },
   {
    "actions": 1,
-   "net_obligations": 216364.82,
-   "recipient": "Professional Systems Associates, Inc.",
-   "recipient_uei": "CPXAXLLYQYT3"
+   "net_obligations": 23229.48,
+   "recipient": "Thundercat Technology, LLC",
+   "recipient_uei": "UER4AJLUB8D5"
   },
   {
-   "actions": 2,
-   "net_obligations": 41391.51,
-   "recipient": "Document Storage Systems, Inc.",
-   "recipient_uei": "EJL2XFJ1BZJ1"
+   "actions": 1,
+   "net_obligations": 17008.0,
+   "recipient": "Lrp Publications, Inc.",
+   "recipient_uei": "UCMPFP9EH2R5"
+  },
+  {
+   "actions": 1,
+   "net_obligations": 15304.0,
+   "recipient": "Commski LLC",
+   "recipient_uei": "T8AXT4Q6LRH3"
+  },
+  {
+   "actions": 1,
+   "net_obligations": 65.0,
+   "recipient": "Verizon Maryland LLC",
+   "recipient_uei": "UFPPJTUBUMK7"
   }
  ],
- "trend_obligations": 7696991.57,
+ "trend_obligations": 21883.56,
  "trend_weeks": 12,
  "unfetched_weeks": [
-  "2026-W39",
   "2026-W40",
   "2026-W41",
   "2026-W42",
@@ -120,9 +119,10 @@
   "2026-W46",
   "2026-W47",
   "2026-W48",
-  "2026-W49"
+  "2026-W49",
+  "2026-W50"
  ],
- "week": "2026-W50",
- "week_ending": "2026-12-13",
+ "week": "2026-W51",
+ "week_ending": "2026-12-20",
  "weeks_past_threshold": 0
 }
