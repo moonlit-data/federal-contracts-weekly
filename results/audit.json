@@ -1,20 +1,9 @@
 {
- "awards_scanned": 2826,
- "fy_end": "2026-09-30",
- "fy_final3_net": 0,
- "fy_straddle_net": 0,
- "fy_straddle_weeks": [
-  "2026-W39",
-  "2026-W40"
- ],
- "post_fy_week": {
-  "actions": 0,
-  "deobligation_mods": 0,
-  "largest_new_award": 0.0,
-  "net_obligations": 0,
-  "new_awards": 0,
-  "week": "2026-W41",
-  "zero_dollar_mods": 0
- },
- "transactions_in_window": 11
+ "awards_scanned": 2844,
+ "fy_end": null,
+ "fy_final3_net": null,
+ "fy_straddle_net": null,
+ "fy_straddle_weeks": [],
+ "post_fy_week": null,
+ "transactions_in_window": 15
 }

@@ -1,29 +1,29 @@
 {
- "data_pulled": "2026-12-21",
+ "data_pulled": "2026-12-28",
  "data_quality": {
-  "api_total": 11,
-  "award_api_total": 2826,
-  "award_rows_fetched": 2826,
-  "awards_pulled": "2026-12-21",
+  "api_total": 15,
+  "award_api_total": 2844,
+  "award_rows_fetched": 2844,
+  "awards_pulled": "2026-12-28",
   "duplicates_in_response": 0,
   "extra_rows_stored": 0,
   "missing_naics": 0,
   "missing_recipient": 0,
-  "negative_rows": 2,
-  "rows_fetched": 11,
-  "tx_pulled": "2026-12-21",
+  "negative_rows": 3,
+  "rows_fetched": 15,
+  "tx_pulled": "2026-12-28",
   "week_incomplete": true
  },
  "expire_window_months": [
   6,
   12
  ],
- "expiring_contracts": 314,
- "expiring_value": 1106304036.28,
- "expiring_value_excluding_largest": 1002215813.77,
+ "expiring_contracts": 318,
+ "expiring_value": 1103798996.22,
+ "expiring_value_excluding_largest": 999710773.71,
  "incomplete_days": 21,
  "incomplete_weeks": [
-  "2026-W51"
+  "2026-W52"
  ],
  "largest_expiring": {
   "agency": "Department of Defense",
@@ -47,70 +47,69 @@
    "FL"
   ]
  },
- "modifications": 7,
- "net_obligations": 21883.56,
- "new_actions": 11,
- "new_awards": 4,
+ "modifications": 12,
+ "net_obligations": 4964155.84,
+ "new_actions": 15,
+ "new_awards": 3,
  "peak_week": null,
  "peak_week_net_obligations": null,
  "top_agencies": [
   {
-   "agency": "Department of Transportation",
-   "net_obligations": 188624.11
+   "agency": "General Services Administration",
+   "net_obligations": 4069064.14
+  },
+  {
+   "agency": "Social Security Administration",
+   "net_obligations": 521385.0
   },
   {
    "agency": "National Aeronautics and Space Administration",
-   "net_obligations": 23229.48
+   "net_obligations": 363796.41
   },
   {
-   "agency": "Nuclear Regulatory Commission",
-   "net_obligations": 17008.0
+   "agency": "Department of Homeland Security",
+   "net_obligations": 114264.99
   },
   {
-   "agency": "Department of State",
-   "net_obligations": 15304.0
-  },
-  {
-   "agency": "Department of Justice",
-   "net_obligations": 65.0
+   "agency": "Department of Commerce",
+   "net_obligations": 12544.31
   }
  ],
  "top_recipients": [
   {
    "actions": 1,
-   "net_obligations": 188624.11,
-   "recipient": "Microtechnologies LLC",
-   "recipient_uei": "CL69E7KATK59"
+   "net_obligations": 3948417.11,
+   "recipient": "Mantech Advanced Systems International, Inc.",
+   "recipient_uei": "JY2BDT2K58Z6"
+  },
+  {
+   "actions": 2,
+   "net_obligations": 993429.92,
+   "recipient": "Booz Allen Hamilton Inc",
+   "recipient_uei": "JCBMLGPE6Z71"
   },
   {
    "actions": 1,
-   "net_obligations": 23229.48,
-   "recipient": "Thundercat Technology, LLC",
-   "recipient_uei": "UER4AJLUB8D5"
+   "net_obligations": 521385.0,
+   "recipient": "Florida Dept of Health Bureau Vital",
+   "recipient_uei": "HU6LFPYLM7Q8"
   },
   {
    "actions": 1,
-   "net_obligations": 17008.0,
-   "recipient": "Lrp Publications, Inc.",
-   "recipient_uei": "UCMPFP9EH2R5"
+   "net_obligations": 328000.0,
+   "recipient": "Banana River Software LLC",
+   "recipient_uei": "S3B7DUQNRA77"
   },
   {
    "actions": 1,
-   "net_obligations": 15304.0,
-   "recipient": "Commski LLC",
-   "recipient_uei": "T8AXT4Q6LRH3"
-  },
-  {
-   "actions": 1,
-   "net_obligations": 65.0,
-   "recipient": "Verizon Maryland LLC",
-   "recipient_uei": "UFPPJTUBUMK7"
+   "net_obligations": 96475.29,
+   "recipient": "Westwind Computer Products, Inc.",
+   "recipient_uei": "ZF2JKBE7K285"
   }
  ],
- "trend_obligations": 21883.56,
+ "trend_obligations": 4964155.84,
  "trend_weeks": 12,
  "unfetched_weeks": [
-  "2026-W40",
   "2026-W41",
   "2026-W42",
   "2026-W43",
@@ -120,9 +119,10 @@
   "2026-W47",
   "2026-W48",
   "2026-W49",
-  "2026-W50"
+  "2026-W50",
+  "2026-W51"
  ],
- "week": "2026-W51",
- "week_ending": "2026-12-20",
+ "week": "2026-W52",
+ "week_ending": "2026-12-27",
  "weeks_past_threshold": 0
 }
